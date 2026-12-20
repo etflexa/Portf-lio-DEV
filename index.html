@@ -1,423 +1,1165 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 
 <head>
-
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Eduardo Teixeira | Desenvolvedor Full Stack | React, Node.js, IA e NetSuite</title>
-
-  <link rel="icon" href="/favicon.ico" sizes="any">
+  <title>Eduardo Teixeira | Desenvolvedor Full Stack &amp; IA</title>
 
   <meta name="description"
-  content="Portfólio de Eduardo Teixeira, Desenvolvedor Full Stack especializado em React, Node.js, APIs, Inteligência Artificial, Oracle NetSuite e automação de processos empresariais.">
-
+    content="Portfólio de Eduardo Teixeira, Desenvolvedor Full Stack e IA: React, Node.js, Python, Oracle NetSuite, automação, agentes de IA e visão computacional.">
   <meta name="keywords"
-  content="Eduardo Teixeira, Desenvolvedor Full Stack, React, Node.js, JavaScript, IA, Inteligência Artificial, Oracle NetSuite, SuiteScript, APIs REST, Portfólio">
-
-  <meta name="author" content="Eduardo Teixeira">
-
+    content="Eduardo Teixeira, Desenvolvedor Full Stack, Desenvolvedor IA, React, Next.js, Node.js, NestJS, Python, FastAPI, TypeScript, Oracle NetSuite, SuiteScript, RAG, LangChain, Agentes de IA, Visão Computacional, automação, Macapá, portfólio">
+  <meta name="author" content="Eduardo Teixeira Flexa">
   <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#05060f">
 
-  <link rel="canonical" href="https://teixeiradev.com.br">
+  <link rel="canonical" href="https://teixeiradev.com.br/">
+  <link rel="alternate" hreflang="pt-BR" href="https://teixeiradev.com.br/">
+  <link rel="alternate" hreflang="en-US" href="https://teixeiradev.com.br/?lang=en">
+  <link rel="alternate" hreflang="es-ES" href="https://teixeiradev.com.br/?lang=es">
+  <link rel="alternate" hreflang="x-default" href="https://teixeiradev.com.br/">
 
-  <meta name="theme-color" content="#0f172a">
-
-  <meta property="og:title"
-content="Eduardo Teixeira | Desenvolvedor Full Stack">
-
+  <meta property="og:title" content="Eduardo Teixeira | Desenvolvedor Full Stack &amp; IA">
   <meta property="og:description"
-  content="Desenvolvedor especializado em React, Node.js, Inteligência Artificial e Oracle NetSuite.">
-
-  <meta property="og:image"
-  content="https://teixeiradev.com.br/img/perfil.jpeg">
-
-  <meta property="og:url"
-  content="https://teixeiradev.com.br">
-
-  <meta property="og:type"
-  content="website">
-
-  <meta property="og:locale"
-  content="pt_BR">
-
+    content="Aplicações web, integrações e IA aplicada — do requisito à produção. Conheça meus projetos e experiências.">
+  <meta property="og:image" content="https://teixeiradev.com.br/img/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Portfólio de Eduardo Teixeira — Desenvolvedor Full Stack &amp; IA">
+  <meta property="og:url" content="https://teixeiradev.com.br/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Eduardo Teixeira | Desenvolvedor Full Stack &amp; IA">
+  <meta name="twitter:description" content="Portfólio de Eduardo Teixeira — software, automação e IA aplicada.">
+  <meta name="twitter:image" content="https://teixeiradev.com.br/img/og-cover.jpg">
+  <meta name="twitter:image:alt" content="Portfólio de Eduardo Teixeira — Desenvolvedor Full Stack &amp; IA">
 
-  <meta name="twitter:title"
-  content="Eduardo Teixeira | Desenvolvedor Full Stack">
+  <link rel="icon" href="./img/favicon.png" type="image/png">
+  <link rel="alternate icon" href="./favicon.ico" sizes="any">
 
-  <meta name="twitter:description"
-  content="Portfólio profissional de Eduardo Teixeira.">
-
-  <meta name="twitter:image"
-  content="https://teixeiradev.com.br/img/perfil.jpeg">
-
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Noto+Sans+JP:wght@500;700;900&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
 
   <link rel="preload" href="css/style.css" as="style">
   <link rel="stylesheet" href="css/style.css">
 
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script>
+    document.documentElement.classList.add('js');
+    window.setTimeout(function () {
+      if (!window.__portfolioRevealReady) {
+        document.documentElement.classList.add('reveal-ready');
+      }
+    }, 2500);
+  </script>
 
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
-
-  
-
-  <link rel="icon" href="./img/favicon.png">
-
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Eduardo Teixeira Flexa",
+    "alternateName": "Eduardo Teixeira",
+    "url": "https://teixeiradev.com.br/",
+    "image": "https://teixeiradev.com.br/img/perfil.jpeg",
+    "jobTitle": "Desenvolvedor Full Stack & IA",
+    "description": "Desenvolvedor Full Stack com mais de 4 anos de experiência em React, Node.js, Python, Oracle NetSuite e IA aplicada.",
+    "email": "mailto:teixeira_wifi@hotmail.com",
+    "telephone": "+55-96-99179-2845",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Macapá",
+      "addressRegion": "AP",
+      "addressCountry": "BR"
+    },
+    "alumniOf": [
+      {
+        "@type": "CollegeOrUniversity",
+        "name": "Universidade Federal do Amapá (UNIFAP)"
+      }
+    ],
+    "knowsAbout": [
+      "React", "Next.js", "TypeScript", "Node.js", "NestJS", "Python", "FastAPI",
+      "Oracle NetSuite", "SuiteScript", "RAG", "LangChain", "Agentes de IA",
+      "Visão Computacional", "YOLOv8", "RF-DETR", "Automação"
+    ],
+    "sameAs": [
+      "https://github.com/etflexa",
+      "https://www.linkedin.com/in/eduardoteixeiradev/",
+      "https://www.youtube.com/@teixeiraeduardo2310"
+    ]
+  }
+  </script>
 </head>
 
 <body>
 
-  
-  <header class="navbar">
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
-    <div class="container nav-content">
+  <!-- Sprite de ícones -->
+  <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <symbol id="i-github" viewBox="0 0 24 24">
+      <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.69 5.41-5.25 5.69.41.35.78 1.05.78 2.12 0 1.53-.01 2.76-.01 3.14 0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z" />
+    </symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24">
+      <path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 1 1 0-4.13 2.07 2.07 0 0 1 0 4.13zM7.12 20.45H3.55V9h3.57v11.45z" />
+    </symbol>
+    <symbol id="i-youtube" viewBox="0 0 24 24">
+      <path d="M23.5 6.5a3 3 0 0 0-2.1-2.1C19.5 3.9 12 3.9 12 3.9s-7.5 0-9.4.5A3 3 0 0 0 .5 6.5C0 8.4 0 12 0 12s0 3.6.5 5.5a3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1c.5-1.9.5-5.5.5-5.5s0-3.6-.5-5.5zM9.6 15.6V8.4L15.8 12l-6.2 3.6z" />
+    </symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24">
+      <path d="M12 19V5" />
+      <path d="m5 12 7-7 7 7" />
+    </symbol>
+    <symbol id="i-arrow-down" viewBox="0 0 24 24">
+      <path d="M12 5v14" />
+      <path d="m19 12-7 7-7-7" />
+    </symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24">
+      <path d="M5 12h14" />
+      <path d="m13 6 6 6-6 6" />
+    </symbol>
+    <symbol id="i-external" viewBox="0 0 24 24">
+      <path d="M7 17 17 7" />
+      <path d="M8 7h9v9" />
+    </symbol>
+    <symbol id="i-download" viewBox="0 0 24 24">
+      <path d="M12 3v12" />
+      <path d="m8 11 4 4 4-4" />
+      <path d="M4 21h16" />
+    </symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24">
+      <rect x="3" y="5" width="18" height="14" rx="2" />
+      <path d="m3 7 9 6 9-6" />
+    </symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24">
+      <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.4 2.1L8.1 9.9a16 16 0 0 0 6 6l1.4-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z" />
+    </symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24">
+      <path d="M12 21s7-6.1 7-12a7 7 0 1 0-14 0c0 5.9 7 12 7 12z" />
+      <circle cx="12" cy="9" r="2.5" />
+    </symbol>
+    <symbol id="i-check" viewBox="0 0 24 24">
+      <path d="m4 12.5 5 5L20 6.5" />
+    </symbol>
+  </svg>
 
-      <h2 class="logo">public teixeira (dev) {...}</h2>
+  <canvas id="petals" class="petals" aria-hidden="true"></canvas>
+  <div class="page-noise" aria-hidden="true"></div>
 
-      <nav>
-        <ul>
-          <li><a href="#home">Home</a></li>
+  <header class="site-header" id="topo">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="Eduardo Teixeira — voltar ao início">
+        <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+        <span class="brand-text">teixeira<span class="brand-dot">.dev</span></span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navegação principal">
+        <ul class="nav-links">
           <li><a href="#sobre">Sobre</a></li>
-          <li><a href="#tecnologias">Tecnologias</a></li>
           <li><a href="#experiencia">Experiência</a></li>
           <li><a href="#projetos">Projetos</a></li>
+          <li><a href="#stack">Stack</a></li>
+          <li><a href="#formacao">Formação</a></li>
           <li><a href="#contato">Contato</a></li>
         </ul>
       </nav>
 
-      
+      <div class="nav-actions">
+        <div class="lang-switcher" role="group" aria-label="Idioma">
+          <button class="lang-btn is-active" type="button" data-lang="pt" aria-label="Português (Brasil)"
+            title="Português (Brasil)" aria-pressed="true">
+            <svg class="flag" viewBox="0 0 24 16" aria-hidden="true" focusable="false">
+              <rect width="24" height="16" fill="#009c3b" />
+              <path d="M12 2.3 21.2 8 12 13.7 2.8 8Z" fill="#ffdf00" />
+              <circle cx="12" cy="8" r="3.5" fill="#002776" />
+              <path d="M7.7 7.4c2.6-.8 6.2-.5 8.9.9" fill="none" stroke="#fff" stroke-width="1" />
+            </svg>
+          </button>
+          <button class="lang-btn" type="button" data-lang="en" aria-label="English (US)" title="English (US)"
+            aria-pressed="false">
+            <svg class="flag" viewBox="0 0 24 16" aria-hidden="true" focusable="false">
+              <rect width="24" height="16" fill="#fff" />
+              <g fill="#b22234">
+                <rect width="24" height="1.23" />
+                <rect y="2.46" width="24" height="1.23" />
+                <rect y="4.92" width="24" height="1.23" />
+                <rect y="7.38" width="24" height="1.23" />
+                <rect y="9.85" width="24" height="1.23" />
+                <rect y="12.31" width="24" height="1.23" />
+                <rect y="14.77" width="24" height="1.23" />
+              </g>
+              <rect width="10" height="8.62" fill="#3c3b6e" />
+              <g fill="#fff">
+                <circle cx="2" cy="2" r=".45" />
+                <circle cx="5" cy="2" r=".45" />
+                <circle cx="8" cy="2" r=".45" />
+                <circle cx="3.5" cy="3.9" r=".45" />
+                <circle cx="6.5" cy="3.9" r=".45" />
+                <circle cx="2" cy="5.8" r=".45" />
+                <circle cx="5" cy="5.8" r=".45" />
+                <circle cx="8" cy="5.8" r=".45" />
+                <circle cx="3.5" cy="7.4" r=".45" />
+                <circle cx="6.5" cy="7.4" r=".45" />
+              </g>
+            </svg>
+          </button>
+          <button class="lang-btn" type="button" data-lang="es" aria-label="Español (España)"
+            title="Español (España)" aria-pressed="false">
+            <svg class="flag" viewBox="0 0 24 16" aria-hidden="true" focusable="false">
+              <rect width="24" height="16" fill="#aa151b" />
+              <rect y="4" width="24" height="8" fill="#f1bf00" />
+              <rect x="5.6" y="5.7" width="2.2" height="4.2" rx=".4" fill="#aa151b" stroke="#f1bf00"
+                stroke-width=".5" />
+              <rect x="5.9" y="6.5" width=".6" height="1.4" fill="#f1bf00" />
+              <rect x="6.9" y="6.5" width=".6" height="1.4" fill="#f1bf00" />
+            </svg>
+          </button>
+        </div>
 
+        <a class="btn btn-primary btn-sm nav-cv" href="curriculo.pdf" download>
+          <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-download"></use></svg>
+          Currículo
+        </a>
+        <button class="nav-toggle" type="button" aria-label="Abrir menu" aria-expanded="false"
+          aria-controls="mobile-menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
     </div>
 
+    <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+      <div class="container">
+        <ul>
+          <li><a href="#sobre"><span>Sobre</span><span class="jp" lang="ja">紹介</span></a></li>
+          <li><a href="#experiencia"><span>Experiência</span><span class="jp" lang="ja">経歴</span></a></li>
+          <li><a href="#projetos"><span>Projetos</span><span class="jp" lang="ja">作品</span></a></li>
+          <li><a href="#stack"><span>Stack</span><span class="jp" lang="ja">技術</span></a></li>
+          <li><a href="#formacao"><span>Formação</span><span class="jp" lang="ja">学歴</span></a></li>
+          <li><a href="#contato"><span>Contato</span><span class="jp" lang="ja">連絡</span></a></li>
+        </ul>
+        <a class="btn btn-primary mobile-cv" href="curriculo.pdf" download>
+          <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-download"></use></svg>
+          Baixar currículo
+        </a>
+      </div>
+    </div>
   </header>
 
+  <main class="site-main" id="conteudo">
 
-  <section class="hero" id="home">
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="glow glow-cyan"></div>
+        <div class="glow glow-red"></div>
+        <div class="grid-floor"></div>
+        <div class="speed-lines"></div>
+        <div class="halftone"></div>
+      </div>
 
-    <div class="container hero-content">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <div class="hero-side-jp" lang="ja" aria-hidden="true">コードで、未来を創る。</div>
 
-      <div class="hero-text">
+          <p class="hero-kicker">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            Disponível para oportunidades
+            <span class="kicker-jp" lang="ja">/ 開発者</span>
+          </p>
 
-        <h1>Olá, eu sou <span>Eduardo</span></h1>
+          <h1 class="hero-title" id="hero-title">
+            <span class="hero-line">Eduardo</span>
+            <span class="hero-line hero-line--accent">Teixeira</span>
+          </h1>
 
-        <h2>Desenvolvedor Web FullStack</h2>
+          <p class="hero-role">
+            <span class="role-prompt" aria-hidden="true">&gt;</span>
+            <span class="sr-only">Full Stack e IA; Automação e ERP; Agentes de IA; Visão Computacional.</span>
+            <span class="type-wrap" aria-hidden="true">
+              <span id="typewriter" class="typewriter"
+                data-words="Full Stack &amp; IA|Automação &amp; ERP|Agentes de IA|Visão Computacional">Full Stack &amp; IA</span><span
+                class="caret"></span>
+            </span>
+          </p>
 
-        <p>
-          Desenvolvo aplicações web modernas focadas em performance,
-          escalabilidade e experiência do usuário.
-        </p>
+          <p class="hero-desc" data-i18n-html="hero.desc">
+            Transformo necessidades de negócio em <strong>aplicações web</strong>, <strong>integrações</strong> e
+            <strong>IA aplicada</strong>. Mais de 4 anos construindo software em produção — do levantamento de
+            requisitos à entrega, com foco em performance e resultados mensuráveis.
+          </p>
 
-        <div class="hero-buttons">
-          <a href="#projetos" class="btn-primary">Ver Projetos</a>
-          <a href="#contato" class="btn-secondary">Contato</a>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projetos">
+              Ver projetos
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow-down"></use></svg>
+            </a>
+            <a class="btn btn-ghost" href="curriculo.pdf" download>
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-download"></use></svg>
+              Baixar currículo
+            </a>
+            <div class="hero-socials" aria-label="Redes profissionais">
+              <a class="icon-link" href="https://github.com/etflexa" target="_blank" rel="noopener noreferrer"
+                aria-label="GitHub de Eduardo Teixeira">
+                <svg class="icon icon--fill" aria-hidden="true" focusable="false"><use href="#i-github"></use></svg>
+              </a>
+              <a class="icon-link" href="https://www.linkedin.com/in/eduardoteixeiradev/" target="_blank"
+                rel="noopener noreferrer" aria-label="LinkedIn de Eduardo Teixeira">
+                <svg class="icon icon--fill" aria-hidden="true" focusable="false"><use href="#i-linkedin"></use></svg>
+              </a>
+              <a class="icon-link" href="https://www.youtube.com/@teixeiraeduardo2310" target="_blank"
+                rel="noopener noreferrer" aria-label="Canal no YouTube de Eduardo Teixeira">
+                <svg class="icon icon--fill" aria-hidden="true" focusable="false"><use href="#i-youtube"></use></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-stats" aria-label="Principais resultados">
+            <div class="stat">
+              <span class="stat-value">4+</span>
+              <span class="stat-label">anos de experiência</span>
+            </div>
+            <div class="stat">
+              <span class="stat-value">40%</span>
+              <span class="stat-label">menos tempo em processos manuais</span>
+            </div>
+            <div class="stat">
+              <span class="stat-value">50%</span>
+              <span class="stat-label">menos atendimentos não finalizados</span>
+            </div>
+            <div class="stat">
+              <span class="stat-value">2</span>
+              <span class="stat-label">formações em TI pela UNIFAP</span>
+            </div>
+          </div>
         </div>
 
+        <div class="hero-visual">
+          <div class="torii" aria-hidden="true">
+            <svg viewBox="0 0 240 280" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 34C51 10 85 2 120 2s69 8 108 32l-7 22C185 38 152 31 120 31S55 38 19 56l-7-22Z" />
+              <rect x="38" y="92" width="164" height="16" rx="3" />
+              <rect x="57" y="56" width="18" height="212" rx="2" />
+              <rect x="165" y="56" width="18" height="212" rx="2" />
+              <rect x="98" y="62" width="44" height="24" rx="2" />
+              <rect x="46" y="262" width="40" height="10" rx="2" />
+              <rect x="154" y="262" width="40" height="10" rx="2" />
+            </svg>
+          </div>
+
+          <div class="profile-wrap">
+            <div class="profile-panel">
+              <div class="profile-topbar">
+                <span>ID_001 / PERFIL</span>
+                <span class="online">online</span>
+              </div>
+              <div class="profile-img">
+                <img src="img/perfil.jpeg" width="977" height="977"
+                  alt="Foto de Eduardo Teixeira, desenvolvedor Full Stack e IA" fetchpriority="high"
+                  decoding="async">
+                <span class="profile-halftone" aria-hidden="true"></span>
+                <span class="profile-scan" aria-hidden="true"></span>
+              </div>
+              <div class="profile-caption">
+                <span class="profile-name">Eduardo Teixeira Flexa</span>
+                <span class="profile-jp" lang="ja">フルスタック開発者</span>
+              </div>
+            </div>
+
+            <span class="stamp" aria-hidden="true">開発</span>
+
+            <span class="float-chip chip-react" aria-hidden="true">React + Node.js</span>
+            <span class="float-chip chip-ai" aria-hidden="true"><i class="chip-dot"></i> IA aplicada</span>
+            <span class="float-chip chip-netsuite" aria-hidden="true">Oracle NetSuite</span>
+
+            <span class="vertical-jp" lang="ja" aria-hidden="true">フルスタック・エンジニア</span>
+          </div>
+        </div>
       </div>
 
-      <div class="hero-image">
-        <img loading="lazy" src="img/perfil.jpeg" alt="Eduardo Teixeira Desenvolvedor Full Stack">
+      <div class="tech-marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <div class="marquee-group">
+            <span>React</span><i>✦</i><span>Next.js</span><i>✦</i><span>TypeScript</span><i>✦</i><span>Node.js</span><i>✦</i><span>NestJS</span><i>✦</i><span>Python</span><i>✦</i><span>FastAPI</span><i>✦</i><span>PostgreSQL</span><i>✦</i><span>MongoDB</span><i>✦</i><span>Docker</span><i>✦</i><span>Oracle NetSuite</span><i>✦</i><span>SuiteScript</span><i>✦</i><span>LangChain</span><i>✦</i><span>RAG</span><i>✦</i><span>Agentes de IA</span><i>✦</i><span>YOLOv8</span><i>✦</i>
+          </div>
+          <div class="marquee-group">
+            <span>React</span><i>✦</i><span>Next.js</span><i>✦</i><span>TypeScript</span><i>✦</i><span>Node.js</span><i>✦</i><span>NestJS</span><i>✦</i><span>Python</span><i>✦</i><span>FastAPI</span><i>✦</i><span>PostgreSQL</span><i>✦</i><span>MongoDB</span><i>✦</i><span>Docker</span><i>✦</i><span>Oracle NetSuite</span><i>✦</i><span>SuiteScript</span><i>✦</i><span>LangChain</span><i>✦</i><span>RAG</span><i>✦</i><span>Agentes de IA</span><i>✦</i><span>YOLOv8</span><i>✦</i>
+          </div>
+        </div>
       </div>
+    </section>
 
-    </div>
+    <!-- ===================== SOBRE ===================== -->
+    <section class="section about" id="sobre" aria-labelledby="sobre-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="section-index" aria-hidden="true">01</span>
+          <div class="section-heading">
+            <p class="section-kicker" data-i18n-html="about.kicker">01 / About me <span lang="ja">紹介</span></p>
+            <h2 class="section-title" id="sobre-title" data-i18n-html="about.title">Sobre <span class="accent">mim</span></h2>
+            <p class="section-lead">Código, produto e negócio na mesma mesa — com um pouco de estética de anime no
+              caminho.</p>
+          </div>
+        </div>
 
-  </section>
+        <div class="about-grid">
+          <div class="about-copy" data-reveal>
+            <p class="about-lead" data-i18n-html="about.p1">
+              Sou desenvolvedor <strong>Full Stack</strong> com mais de 4 anos de experiência, unindo engenharia web,
+              automação e <strong>IA aplicada</strong>. Atuei na Exact Consultoria (Grupo Foco Solution Provider),
+              desenvolvo produtos próprios e hoje concilio trabalho freelance com voluntariado em cibersegurança.
+            </p>
+            <p data-i18n-html="about.p2">
+              Meu trabalho vai além do código: entendo o problema de negócio, desenho a solução e entrego software em
+              produção. Já automatizei rotinas financeiras no <strong>Oracle NetSuite</strong> com SuiteScript,
+              reduzindo em <strong>40%</strong> o tempo de processamento manual, e usei <strong>agentes de IA</strong>
+              para reduzir em <strong>50%</strong> os atendimentos não finalizados.
+            </p>
+            <p data-i18n-html="about.p3">
+              Concluí a pós-graduação em Projetos em Inteligência Artificial pela UNIFAP e sigo aprofundando LLMs,
+              RAG, agentes e visão computacional. Busco oportunidades como <strong>Desenvolvedor Full Stack</strong>,
+              <strong>AI Engineer</strong> ou em <strong>automação</strong> — remoto ou híbrido.
+            </p>
+            <div class="about-focus">
+              <span class="focus-tag">Full Stack</span>
+              <span class="focus-tag">IA aplicada</span>
+              <span class="focus-tag">Automação</span>
+              <span class="focus-tag">ERP &amp; NetSuite</span>
+            </div>
+          </div>
 
+          <aside class="about-card" data-reveal aria-label="Resumo profissional">
+            <div class="about-card-head">
+              <span>Perfil</span>
+              <span class="jp" lang="ja">プロフィール</span>
+            </div>
+            <dl class="fact-list">
+              <div class="fact">
+                <dt>Base</dt>
+                <dd>Macapá – AP · Remoto</dd>
+              </div>
+              <div class="fact">
+                <dt>Formação</dt>
+                <dd>Ciência da Computação + Pós em Projetos de IA (UNIFAP)</dd>
+              </div>
+              <div class="fact">
+                <dt>Foco</dt>
+                <dd>Full Stack · IA aplicada · Automação</dd>
+              </div>
+              <div class="fact">
+                <dt>Experiência</dt>
+                <dd>4+ anos (2021–2025) + freelance desde 2026</dd>
+              </div>
+              <div class="fact">
+                <dt>Idiomas</dt>
+                <dd>Português nativo · Inglês intermediário</dd>
+              </div>
+              <div class="fact">
+                <dt>Status</dt>
+                <dd><span class="status-open"><i></i> Aberto a oportunidades</span></dd>
+              </div>
+            </dl>
+            <div class="about-quote">
+              <p lang="ja">コードは、課題を解くための道具。</p>
+              <span>“Código é ferramenta para resolver problemas.”</span>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
 
-  <section class="sobre" id="sobre">
+    <!-- ===================== EXPERIÊNCIA ===================== -->
+    <section class="section experience" id="experiencia" aria-labelledby="experiencia-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="section-index" aria-hidden="true">02</span>
+          <div class="section-heading">
+            <p class="section-kicker" data-i18n-html="experience.kicker">02 / Experience <span lang="ja">経歴</span></p>
+            <h2 class="section-title" id="experiencia-title" data-i18n-html="experience.title">Experiência</h2>
+            <p class="section-lead">Da automação financeira em ERP a agentes de IA — entregas reais, com impacto
+              medido.</p>
+          </div>
+        </div>
 
-    <div class="container">
+        <div class="timeline" data-reveal-group>
+          <article class="timeline-item" data-reveal>
+            <div class="timeline-meta">
+              <span class="timeline-date">04/2026 — Atual</span>
+              <span class="timeline-badge">Freelance</span>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-head">
+                <div>
+                  <h3>Desenvolvedor Full Stack &amp; Especialista em Automação</h3>
+                  <p class="timeline-company">Autônomo · Macapá, AP</p>
+                </div>
+                <span class="timeline-tag">Full Stack</span>
+              </div>
+              <ul class="timeline-list" data-i18n-html="experience.freelance.bullets">
+                <li>Desenvolvo aplicações web e mobile com <strong>React, React Native e Node.js</strong> para clientes
+                  externos, do levantamento de requisitos ao suporte pós-implantação.</li>
+                <li>Implemento automações com <strong>Python</strong> e integrações de APIs para eliminar tarefas
+                  repetitivas e ganhar escala operacional.</li>
+                <li>Mantenho sistemas legados, corrijo regras de negócio e garanto a integridade das aplicações.</li>
+                <li>Construo interfaces responsivas com TailwindCSS e conduzo o ciclo completo de entrega.</li>
+              </ul>
+              <ul class="chip-list">
+                <li class="chip">React</li>
+                <li class="chip">React Native</li>
+                <li class="chip">Node.js</li>
+                <li class="chip">Python</li>
+                <li class="chip">TailwindCSS</li>
+              </ul>
+            </div>
+          </article>
 
-      <h2 class="section-title">Sobre Mim</h2>
+          <article class="timeline-item" data-reveal>
+            <div class="timeline-meta">
+              <span class="timeline-date">09/2026 — Atual</span>
+              <span class="timeline-badge">Voluntário</span>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-head">
+                <div>
+                  <h3>Analista de Cibersegurança Júnior</h3>
+                  <p class="timeline-company">Focus Tecnologia</p>
+                </div>
+                <span class="timeline-tag">Segurança</span>
+              </div>
+              <ul class="timeline-list" data-i18n-html="experience.focus.bullets">
+                <li>Atuação voluntária com <strong>análise de logs</strong>, <strong>criptografia</strong> e análise de
+                  vulnerabilidades em sistemas web e mobile.</li>
+                <li>Atividades de <strong>Red Team e Blue Team</strong>, além de estudos de IA aplicada à segurança da
+                  informação.</li>
+              </ul>
+              <ul class="chip-list">
+                <li class="chip">Análise de logs</li>
+                <li class="chip">Criptografia</li>
+                <li class="chip">Red Team</li>
+                <li class="chip">Blue Team</li>
+                <li class="chip">IA aplicada</li>
+              </ul>
+            </div>
+          </article>
 
-      <p class="sobre-text">
-        Transformo processos em soluções digitais inteligentes.
-        Sou Desenvolvedor Full Stack formado em Ciência da Computação, especializado na criação de aplicações web, APIs, automação de processos e integração de sistemas. Meu trabalho vai além do desenvolvimento tradicional: analiso desafios de negócio, identifico oportunidades de otimização e desenvolvo soluções que unem software, automação e Inteligência Artificial para gerar resultados reais.
-        Desenvolvo aplicações completas utilizando React, Node.js, JavaScript, bancos de dados, Oracle NetSuite (SuiteScript) e tecnologias de IA, criando sistemas modernos, escaláveis e preparados para uso em produção. Também atuo na integração de APIs, construção de assistentes inteligentes e automação de fluxos operacionais com modelos de linguagem (LLMs).
-        Atendo empresas e profissionais que desejam digitalizar processos, integrar sistemas, automatizar tarefas ou incorporar Inteligência Artificial em seus produtos e operações.
-        Se a tecnologia pode tornar seu negócio mais eficiente, vamos conversar.
+          <article class="timeline-item" data-reveal>
+            <div class="timeline-meta">
+              <span class="timeline-date">07/2022 — 07/2025</span>
+              <span class="timeline-badge">Efetivo</span>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-head">
+                <div>
+                  <h3>Desenvolvedor Web Júnior</h3>
+                  <p class="timeline-company">Exact Consultoria · Grupo Foco Solution Provider · São Paulo, SP</p>
+                </div>
+                <span class="timeline-tag">NetSuite</span>
+              </div>
+              <ul class="timeline-list" data-i18n-html="experience.exact-junior.bullets">
+                <li>Automatizei rotinas financeiras no <strong>Oracle NetSuite</strong> com <strong>SuiteScript
+                    1.0/2.0</strong> e integrei APIs de bancos digitais — redução de <strong>40%</strong> no tempo de
+                  processamento manual de pagamentos e cobranças.</li>
+                <li>Construí APIs REST com <strong>Node.js e NestJS</strong> (MySQL/MongoDB), incluindo a integração
+                  entre o software da empresa e o NetSuite — cerca de <strong>40%</strong> mais produtividade e
+                  <strong>35%</strong> menos erros operacionais.</li>
+                <li>Desenvolvi a versão mobile de um CRM com <strong>React Native + NestJS</strong> e componentes React
+                  para e-commerce e comunicação multicanal (WhatsApp/Telegram).</li>
+                <li>Refatorei arquiteturas, atuei em correções críticas em produção e otimizei prompts e automações com
+                  a <strong>OpenAI API</strong>.</li>
+              </ul>
+              <ul class="chip-list">
+                <li class="chip">Oracle NetSuite</li>
+                <li class="chip">SuiteScript</li>
+                <li class="chip">Node.js</li>
+                <li class="chip">NestJS</li>
+                <li class="chip">React</li>
+                <li class="chip">React Native</li>
+                <li class="chip">OpenAI API</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item" data-reveal>
+            <div class="timeline-meta">
+              <span class="timeline-date">07/2021 — 07/2022</span>
+              <span class="timeline-badge">Estágio</span>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-head">
+                <div>
+                  <h3>Estagiário de TI</h3>
+                  <p class="timeline-company">Exact Consultoria · Grupo Foco Solution Provider · Macapá, AP</p>
+                </div>
+                <span class="timeline-tag">Suporte</span>
+              </div>
+              <ul class="timeline-list" data-i18n-html="experience.exact-intern.bullets">
+                <li>Prestei suporte técnico <strong>N1/N2</strong>, desenvolvi automações administrativas e mantive
+                  páginas web institucionais (HTML, CSS e JavaScript).</li>
+                <li>Colaborei em um e-commerce completo (React, PHP e MySQL) e na refatoração de um app Flutter,
+                  reduzindo o carregamento de 5s para 2s.</li>
+                <li>Participei de testes de QA e documentei processos técnicos, apoiando a redução do tempo médio de
+                  resolução de chamados.</li>
+              </ul>
+              <ul class="chip-list">
+                <li class="chip">React</li>
+                <li class="chip">PHP</li>
+                <li class="chip">MySQL</li>
+                <li class="chip">Flutter</li>
+                <li class="chip">QA</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item" data-reveal>
+            <div class="timeline-meta">
+              <span class="timeline-date">06/2014 — 12/2018</span>
+              <span class="timeline-badge">Administrativo</span>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-head">
+                <div>
+                  <h3>Auxiliar Administrativo · Almoxarife</h3>
+                  <p class="timeline-company">Senac Brasil · Macapá, AP</p>
+                </div>
+                <span class="timeline-tag">Operações</span>
+              </div>
+              <ul class="timeline-list" data-i18n-html="experience.senac.bullets">
+                <li>Rotinas contábeis e financeiras, conciliação, conferência fiscal e apoio a compras e fornecedores.
+                </li>
+                <li>Controle de inventário e almoxarifado via ERP, com <strong>100% de acuracidade</strong> nos saldos de
+                  estoque.</li>
+              </ul>
+              <ul class="chip-list">
+                <li class="chip">Financeiro</li>
+                <li class="chip">Compras</li>
+                <li class="chip">Estoque</li>
+                <li class="chip">ERP</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PROJETOS ===================== -->
+    <section class="section projects" id="projetos" aria-labelledby="projetos-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="section-index" aria-hidden="true">03</span>
+          <div class="section-heading">
+            <p class="section-kicker" data-i18n-html="projects.kicker">03 / Selected work <span lang="ja">作品</span></p>
+            <h2 class="section-title" id="projetos-title" data-i18n-html="projects.title">Projetos <span class="accent">em destaque</span></h2>
+            <p class="section-lead">Produto, engenharia e IA na prática — com links para ver ao vivo ou explorar o
+              código.</p>
+          </div>
+        </div>
+
+        <div class="projects-grid" data-reveal-group>
+
+          <article class="project-card project-card--wide" data-reveal>
+            <a class="project-media" href="https://vias-scan.vercel.app" target="_blank" rel="noopener noreferrer"
+              aria-label="Abrir o ViaScan em uma nova aba">
+              <span class="project-index">01</span>
+              <img src="img/proj-viascan.png" width="1440" height="900" loading="lazy" decoding="async"
+                alt="Interface do ViaScan com envio de imagens, mapa de vias e análises recentes">
+              <span class="project-type">IA · Visão Computacional</span>
+            </a>
+            <div class="project-body">
+              <div class="project-top">
+                <h3>ViaScan</h3>
+                <span class="project-year">2026</span>
+              </div>
+              <p class="project-desc" data-i18n-html="project.viascan.desc">
+                Visão computacional para detectar buracos e rachaduras em vias urbanas. Compara modelos
+                <strong>YOLOv8m</strong> e <strong>RF-DETR Small</strong>, roda inferência local via
+                <strong>FastAPI</strong> e georreferencia ocorrências em bairros de Macapá para apoiar a priorização de
+                reparos.
+              </p>
+              <ul class="project-tags">
+                <li>Python</li>
+                <li>PyTorch</li>
+                <li>YOLOv8</li>
+                <li>RF-DETR</li>
+                <li>FastAPI</li>
+              </ul>
+              <div class="project-links">
+                <a class="project-link" href="https://vias-scan.vercel.app" target="_blank" rel="noopener noreferrer">
+                  Ver ao vivo
+                  <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-external"></use></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-reveal>
+            <a class="project-media" href="https://wisdowkeeper-o6y5.vercel.app" target="_blank"
+              rel="noopener noreferrer" aria-label="Abrir o WisdowKeeper em uma nova aba">
+              <span class="project-index">02</span>
+              <img src="img/proj1.png" width="1851" height="961" loading="lazy" decoding="async"
+                alt="Tela de login do WisdowKeeper com a ilustração do cavaleiro">
+              <span class="project-type">Full Stack</span>
+            </a>
+            <div class="project-body">
+              <div class="project-top">
+                <h3>WisdowKeeper</h3>
+                <span class="project-year">2025</span>
+              </div>
+              <p class="project-desc" data-i18n-html="project.wisdowkeeper.desc">
+                Plataforma de gestão de conhecimento criada como <strong>TCC</strong> para centralizar soluções de ERP
+                e reduzir dúvidas recorrentes. Em produção, com streaming de dados via Cloudflare e redução de
+                <strong>70%</strong> na necessidade de estagiários recorrerem a analistas.
+              </p>
+              <ul class="project-tags">
+                <li>React</li>
+                <li>TailwindCSS</li>
+                <li>Node.js</li>
+                <li>MongoDB</li>
+                <li>Cloudflare</li>
+              </ul>
+              <div class="project-links">
+                <a class="project-link" href="https://wisdowkeeper-o6y5.vercel.app" target="_blank"
+                  rel="noopener noreferrer">
+                  Ver ao vivo
+                  <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-external"></use></svg>
+                </a>
+                <a class="project-link" href="https://github.com/etflexa/wisdowkeeper" target="_blank"
+                  rel="noopener noreferrer">
+                  GitHub
+                  <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-github"></use></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-reveal>
+            <div class="project-media project-media--terminal" aria-hidden="true">
+              <div class="terminal-bar"><span></span><span></span><span></span><em>agente-licitacoes</em></div>
+              <pre class="terminal-body" data-i18n-html="project.agent.terminal"><span class="t-prompt">$</span> <span class="t-cmd">agente "quais pregões abrem em outubro?"</span>
+<span class="t-ok">→</span> consulta à API do monitor de licitações
+<span class="t-ok">→</span> resposta em linguagem natural
+<span class="t-ok">→</span> referências cruzadas com a base
+<span class="t-dim">fallback determinístico sem chave de LLM</span></pre>
+              <span class="project-index">03</span>
+              <span class="project-type">IA · Agentes</span>
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <h3>Agente de Licitações</h3>
+                <span class="project-year">2026</span>
+              </div>
+              <p class="project-desc" data-i18n-html="project.agent.desc">
+                Ecossistema de automação e IA para licitações públicas: um monitor em <strong>Node.js</strong> envia
+                alertas por e-mail e um agente em <strong>Python/FastAPI</strong> responde perguntas em linguagem
+                natural, com contexto compactado, cache de prompt e referências verificáveis.
+              </p>
+              <ul class="project-tags">
+                <li>Python</li>
+                <li>FastAPI</li>
+                <li>Node.js</li>
+                <li>LLM</li>
+                <li>Agentes de IA</li>
+              </ul>
+              <div class="project-links">
+                <a class="project-link" href="https://github.com/etflexa/agente-licitacoes" target="_blank"
+                  rel="noopener noreferrer">
+                  Agente no GitHub
+                  <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-github"></use></svg>
+                </a>
+                <a class="project-link" href="https://github.com/etflexa/monitorDeProcessos" target="_blank"
+                  rel="noopener noreferrer">
+                  Monitor no GitHub
+                  <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-github"></use></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-reveal>
+            <a class="project-media" href="https://macapriceap.onrender.com/" target="_blank" rel="noopener noreferrer"
+              aria-label="Abrir o MacaPrice em uma nova aba">
+              <span class="project-index">04</span>
+              <img src="img/proj4.png" width="908" height="576" loading="lazy" decoding="async"
+                alt="Landing page do MacaPrice com formulário de cadastro e proposta para compradores e fornecedores">
+              <span class="project-type">Produto · Web</span>
+            </a>
+            <div class="project-body">
+              <div class="project-top">
+                <h3>MacaPrice</h3>
+                <span class="project-year">2026</span>
+              </div>
+              <p class="project-desc" data-i18n-html="project.macaprice.desc">
+                Landing page para validar a demanda de uma plataforma de cotação entre compradores e fornecedores
+                locais. Formulário de captação, proposta de valor clara e deploy público para experimento de mercado.
+              </p>
+              <ul class="project-tags">
+                <li>React</li>
+                <li>TypeScript</li>
+                <li>Vite</li>
+                <li>Landing Page</li>
+              </ul>
+              <div class="project-links">
+                <a class="project-link" href="https://macapriceap.onrender.com/" target="_blank"
+                  rel="noopener noreferrer">
+                  Ver ao vivo
+                  <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-external"></use></svg>
+                </a>
+                <a class="project-link" href="https://github.com/etflexa/macaprice" target="_blank"
+                  rel="noopener noreferrer">
+                  GitHub
+                  <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-github"></use></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-reveal>
+            <div class="project-media project-media--terminal" aria-hidden="true">
+              <div class="terminal-bar"><span></span><span></span><span></span><em>pipeline.py</em></div>
+              <pre class="terminal-body" data-i18n-html="project.pipeline.terminal"><span class="t-prompt">$</span> <span class="t-cmd">python pipeline.py</span>
+<span class="t-ok">→</span> 3 fontes integradas
+<span class="t-ok">→</span> star schema no PostgreSQL
+<span class="t-ok">→</span> ETL com limpeza e validação
+<span class="t-ok">→</span> 53 features · modelo de churn</pre>
+              <span class="project-index">05</span>
+              <span class="project-type">Dados · ML</span>
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <h3>Pipeline de Dados e Churn</h3>
+                <span class="project-year">2026</span>
+              </div>
+              <p class="project-desc" data-i18n-html="project.pipeline.desc">
+                Pipeline de engenharia de dados que integra três fontes, modela em <strong>star schema</strong> no
+                PostgreSQL, aplica limpeza e validação e treina um modelo de classificação de churn a partir de
+                <strong>53 features</strong>.
+              </p>
+              <ul class="project-tags">
+                <li>Python</li>
+                <li>PostgreSQL</li>
+                <li>ETL</li>
+                <li>Star Schema</li>
+                <li>Machine Learning</li>
+              </ul>
+              <div class="project-links">
+                <a class="project-link"
+                  href="https://github.com/etflexa/projeto_integrador_bd_engenharia_de_dados" target="_blank"
+                  rel="noopener noreferrer">
+                  GitHub
+                  <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-github"></use></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="projects-more" data-reveal>
+          <a class="btn btn-ghost" href="https://github.com/etflexa" target="_blank" rel="noopener noreferrer">
+            Ver todos os repositórios
+            <svg class="icon icon--fill" aria-hidden="true" focusable="false"><use href="#i-github"></use></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== STACK ===================== -->
+    <section class="section stack" id="stack" aria-labelledby="stack-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="section-index" aria-hidden="true">04</span>
+          <div class="section-heading">
+            <p class="section-kicker" data-i18n-html="stack.kicker">04 / Tech stack <span lang="ja">技術</span></p>
+            <h2 class="section-title" id="stack-title" data-i18n-html="stack.title">Stack <span class="accent">técnica</span></h2>
+            <p class="section-lead">Ferramentas que uso para tirar produto do papel e colocar em produção.</p>
+          </div>
+        </div>
+
+        <div class="stack-grid" data-reveal-group>
+          <article class="stack-card" data-reveal>
+            <span class="stack-glyph" aria-hidden="true">&lt;/&gt;</span>
+            <h3>Front-end</h3>
+            <p class="stack-jp" lang="ja">フロントエンド</p>
+            <ul class="chip-list">
+              <li class="chip">React</li>
+              <li class="chip">Next.js</li>
+              <li class="chip">React Native</li>
+              <li class="chip">TypeScript</li>
+              <li class="chip">JavaScript</li>
+              <li class="chip">TailwindCSS</li>
+              <li class="chip">HTML5</li>
+              <li class="chip">CSS3</li>
+            </ul>
+          </article>
+
+          <article class="stack-card" data-reveal>
+            <span class="stack-glyph" aria-hidden="true">{ }</span>
+            <h3>Back-end &amp; APIs</h3>
+            <p class="stack-jp" lang="ja">バックエンド</p>
+            <ul class="chip-list">
+              <li class="chip">Node.js</li>
+              <li class="chip">NestJS</li>
+              <li class="chip">Express</li>
+              <li class="chip">Fastify</li>
+              <li class="chip">Python</li>
+              <li class="chip">FastAPI</li>
+              <li class="chip">REST APIs</li>
+              <li class="chip">PHP</li>
+            </ul>
+          </article>
+
+          <article class="stack-card" data-reveal>
+            <span class="stack-glyph" aria-hidden="true">SQL</span>
+            <h3>Dados</h3>
+            <p class="stack-jp" lang="ja">データ</p>
+            <ul class="chip-list">
+              <li class="chip">PostgreSQL</li>
+              <li class="chip">MySQL</li>
+              <li class="chip">MongoDB</li>
+              <li class="chip">Modelagem de dados</li>
+              <li class="chip">ETL</li>
+              <li class="chip">SQL</li>
+            </ul>
+          </article>
+
+          <article class="stack-card" data-reveal>
+            <span class="stack-glyph" aria-hidden="true">AI</span>
+            <h3>IA &amp; Visão Computacional</h3>
+            <p class="stack-jp" lang="ja">AI・画像認識</p>
+            <ul class="chip-list">
+              <li class="chip">LLMs &amp; OpenAI API</li>
+              <li class="chip">Engenharia de Prompt</li>
+              <li class="chip">RAG</li>
+              <li class="chip">LangChain</li>
+              <li class="chip">Agentes de IA</li>
+              <li class="chip">PyTorch</li>
+              <li class="chip">YOLOv8</li>
+              <li class="chip">RF-DETR</li>
+            </ul>
+          </article>
+
+          <article class="stack-card" data-reveal>
+            <span class="stack-glyph" aria-hidden="true">ERP</span>
+            <h3>ERP &amp; DevOps</h3>
+            <p class="stack-jp" lang="ja">ERP・インフラ</p>
+            <ul class="chip-list">
+              <li class="chip">Oracle NetSuite</li>
+              <li class="chip">SuiteScript 1.0/2.0</li>
+              <li class="chip">Docker</li>
+              <li class="chip">Git &amp; GitHub</li>
+              <li class="chip">AWS</li>
+              <li class="chip">Google Cloud</li>
+              <li class="chip">Cloudflare</li>
+            </ul>
+          </article>
+
+          <article class="stack-card" data-reveal>
+            <span class="stack-glyph" aria-hidden="true">SEC</span>
+            <h3>Segurança</h3>
+            <p class="stack-jp" lang="ja">セキュリティ</p>
+            <ul class="chip-list">
+              <li class="chip">Análise de logs</li>
+              <li class="chip">Criptografia</li>
+              <li class="chip">Análise de vulnerabilidades</li>
+              <li class="chip">Red Team</li>
+              <li class="chip">Blue Team</li>
+              <li class="chip">IA aplicada à segurança</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FORMAÇÃO ===================== -->
+    <section class="section education" id="formacao" aria-labelledby="formacao-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="section-index" aria-hidden="true">05</span>
+          <div class="section-heading">
+            <p class="section-kicker" data-i18n-html="education.kicker">05 / Education <span lang="ja">学歴</span></p>
+            <h2 class="section-title" id="formacao-title" data-i18n-html="education.title">Formação &amp; <span class="accent">certificações</span></h2>
+            <p class="section-lead">Base sólida em computação, com especialização voltada a projetos de inteligência
+              artificial.</p>
+          </div>
+        </div>
+
+        <div class="edu-grid" data-reveal-group>
+          <div class="edu-list">
+            <article class="edu-card" data-reveal>
+              <p class="edu-date">05/2026 — 12/2026</p>
+              <h3>Pós-graduação em Projetos em Inteligência Artificial</h3>
+              <p>Universidade Federal do Amapá (UNIFAP)</p>
+              <span class="edu-status">Concluído em dez/2026</span>
+            </article>
+
+            <article class="edu-card" data-reveal>
+              <p class="edu-date">03/2016 — 12/2025</p>
+              <h3>Bacharelado em Ciência da Computação</h3>
+              <p>Universidade Federal do Amapá (UNIFAP)</p>
+              <span class="edu-status">Concluído em dez/2025</span>
+            </article>
+          </div>
+
+          <aside class="cert-card" data-reveal aria-label="Certificações e idiomas">
+            <h3>Certificações &amp; cursos</h3>
+            <ul class="cert-list">
+              <li class="cert-item">
+                <div><strong>Otimizando LLMs com RAG</strong><span class="cert-issuer">Rocketseat · 2025</span></div>
+              </li>
+              <li class="cert-item">
+                <div><strong>Engenharia de Prompt e IA Generativa</strong><span class="cert-issuer">Rocketseat ·
+                    2025</span></div>
+              </li>
+              <li class="cert-item">
+                <div><strong>Desenvolvendo Chatbots</strong><span class="cert-issuer">Rocketseat · 2025</span></div>
+              </li>
+              <li class="cert-item">
+                <div><strong>Desenvolvimento Full Stack</strong><span class="cert-issuer">Rocketseat</span></div>
+              </li>
+              <li class="cert-item">
+                <div><strong>Análise de Dados</strong><span class="cert-issuer">Rocketseat</span></div>
+              </li>
+              <li class="cert-item">
+                <div><strong>O básico de Git e GitHub</strong><span class="cert-issuer">Rocketseat · 2024</span></div>
+              </li>
+              <li class="cert-item">
+                <div><strong>Lógica de Programação</strong><span class="cert-issuer">DIO · 2020</span></div>
+              </li>
+            </ul>
+
+            <div class="language-row" aria-label="Idiomas">
+              <span class="lang-pill">Português · Nativo</span>
+              <span class="lang-pill">Inglês · Intermediário</span>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTATO ===================== -->
+    <section class="section contact" id="contato" aria-labelledby="contato-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="section-index" aria-hidden="true">06</span>
+          <div class="section-heading">
+            <p class="section-kicker" data-i18n-html="contact.kicker">06 / Contact <span lang="ja">連絡</span></p>
+            <h2 class="section-title" id="contato-title" data-i18n-html="contact.title">Vamos <span class="accent">conversar</span></h2>
+            <p class="section-lead">Estou aberto a oportunidades Full Stack e IA, além de projetos freelance. Me chame
+              pelo formulário ou pelas redes.</p>
+          </div>
+        </div>
+
+        <div class="contact-grid" data-reveal-group>
+          <div class="contact-info" data-reveal>
+            <h3 class="contact-title" data-i18n-html="contact.headline">Tem um desafio? <span>Vamos construir a solução.</span></h3>
+            <p class="contact-copy">
+              Se você procura alguém que una desenvolvimento web, integrações, automação e IA aplicada — com
+              experiência em produto e processos — me conte sobre o seu projeto. Respondo o mais breve possível.
+            </p>
+
+            <ul class="contact-list">
+              <li class="contact-item">
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-mail"></use></svg>
+                <div>
+                  <span class="contact-label">E-mail</span>
+                  <a href="mailto:teixeira_wifi@hotmail.com">teixeira_wifi@hotmail.com</a>
+                </div>
+              </li>
+              <li class="contact-item">
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-phone"></use></svg>
+                <div>
+                  <span class="contact-label">Telefone</span>
+                  <a href="tel:+5596991792845">+55 (96) 99179-2845</a>
+                </div>
+              </li>
+              <li class="contact-item">
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-pin"></use></svg>
+                <div>
+                  <span class="contact-label">Localização</span>
+                  <span>Macapá, AP · Disponível para remoto</span>
+                </div>
+              </li>
+            </ul>
+
+            <div class="social-row" aria-label="Redes sociais">
+              <a class="social-link" href="https://github.com/etflexa" target="_blank" rel="noopener noreferrer">
+                <svg class="icon icon--fill" aria-hidden="true" focusable="false"><use href="#i-github"></use></svg>
+                GitHub
+              </a>
+              <a class="social-link" href="https://www.linkedin.com/in/eduardoteixeiradev/" target="_blank"
+                rel="noopener noreferrer">
+                <svg class="icon icon--fill" aria-hidden="true" focusable="false"><use href="#i-linkedin"></use></svg>
+                LinkedIn
+              </a>
+              <a class="social-link" href="https://www.youtube.com/@teixeiraeduardo2310" target="_blank"
+                rel="noopener noreferrer">
+                <svg class="icon icon--fill" aria-hidden="true" focusable="false"><use href="#i-youtube"></use></svg>
+                YouTube
+              </a>
+            </div>
+
+            <a class="btn btn-ghost" href="curriculo.pdf" download>
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-download"></use></svg>
+              Baixar currículo em PDF
+            </a>
+          </div>
+
+          <form class="contact-form" id="contact-form" action="https://formspree.io/f/xojkpzdk" method="POST"
+            data-reveal>
+            <div class="field">
+              <label for="name">Seu nome</label>
+              <input id="name" name="name" type="text" placeholder="Como posso te chamar?" autocomplete="name"
+                required>
+            </div>
+            <div class="field">
+              <label for="email">Seu e-mail</label>
+              <input id="email" name="email" type="email" placeholder="voce@empresa.com" autocomplete="email"
+                required>
+            </div>
+            <div class="field">
+              <label for="message">Mensagem</label>
+              <textarea id="message" name="message" rows="5"
+                placeholder="Conte um pouco sobre a oportunidade ou projeto..." required></textarea>
+            </div>
+            <input type="hidden" name="_subject" value="Novo contato pelo portfólio — teixeiradev.com.br">
+            <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <button class="btn btn-primary" type="submit">
+              Enviar mensagem
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg>
+            </button>
+            <p class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="brand" href="#home" aria-label="Eduardo Teixeira — voltar ao início">
+          <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+          <span class="brand-text">teixeira<span class="brand-dot">.dev</span></span>
+        </a>
+        <p>Desenvolvedor Full Stack &amp; IA · Macapá, AP</p>
+      </div>
+      <p class="footer-jp" lang="ja">ありがとうございます</p>
+      <p class="footer-copy">
+        <span>© <span data-year>2026</span> Eduardo Teixeira Flexa. Todos os direitos reservados.</span>
+        <span>Feito com código, café e um pouco de anime.</span>
       </p>
-
     </div>
-
-  </section>
-
-
-  <section class="tecnologias" id="tecnologias">
-
-    <div class="container">
-
-      <h2 class="section-title">Tecnologias</h2>
-
-      <div class="tech-grid">
-
-        <div class="tech-card">
-          <i class="devicon-html5-plain-wordmark"></i>
-        </div>
-
-        <div class="tech-card">
-          <i class="devicon-css3-plain-wordmark"></i>
-        </div>
-
-        <div class="tech-card">
-          <i class="devicon-javascript-plain"></i>
-        </div>
-
-        <div class="tech-card">
-          <i class="devicon-angularjs-plain-wordmark"></i>
-        </div>
-
-        <div class="tech-card">
-          <i class="devicon-react-original-wordmark"></i>
-        </div>
-
-        <div class="tech-card">
-          <i class="devicon-nodejs-plain-wordmark"></i>
-        </div>
-
-        <div class="tech-card">
-          <i class="devicon-git-plain-wordmark"></i>
-        </div>
-        
-
-      </div>
-
-    </div>
-
-  </section>
-
-  
-   <section class="experiencia" id="experiencia">
-
-  <div class="container">
-
-    <h2 class="section-title">Experiência</h2>
-
-    <div class="timeline">
-
-      <div class="timeline-item">
-
-        <div class="timeline-date">
-          2022 - 2025
-        </div>
-
-        <div class="timeline-content">
-
-          <h3>Desenvolvedor Web</h3>
-
-          <h4>Grupo Foco Solution Provider</h4>
-
-          <p>
-            Desenvolvimento de aplicações web modernas utilizando
-            JavaScript, React e Node.js. Implementação de interfaces
-            responsivas e integração com APIs REST. Desenvolvimento de proojetos Netsuite com Suitescript.
-          </p>
-
-        </div>
-
-      </div>
-
-
-      <div class="timeline-item">
-
-        <div class="timeline-date">
-          2021 - 2022
-        </div>
-
-        <div class="timeline-content">
-
-          <h3>Estagiário em Desenvolvimento</h3>
-
-          <h4>Grupo Foco Solution Provider</h4>
-
-          <p>
-            Apoio no desenvolvimento de sistemas internos,
-            manutenção de aplicações web e melhoria da
-            experiência do usuário em interfaces existentes.
-          </p>
-
-        </div>
-
-      </div>
-
-      <div class="timeline-item">
-
-        <div class="timeline-date">
-          2016 - 2025
-        </div>
-
-        <div class="timeline-content">
-
-          <h3>Projetos Acadêmicos</h3>
-
-          <h4>Universidade</h4>
-
-          <p>
-            Desenvolvimento de projetos voltados para
-            aplicações web, bancos de dados e integração
-            de sistemas durante o curso de Ciência da Computação.
-          </p>
-
-        </div>
-
-      </div>
-
-    </div>
-
-  </div>
-
-</section>
-
-  <section class="projetos" id="projetos">
-
-    <div class="container">
-
-      <h2 class="section-title">Projetos</h2>
-
-      <div class="projects-grid">
-
-        <div class="project-card">
-
-          <img loading="lazy" src="img/proj1.png" alt="Sistema WisdomKeeper desenvolvido em React e Node.js">
-
-          <h3>WisdowKeeper: Sistema de Gestão do conhecimento</h3>
-
-          <p class="project_description">Projeto de Conclusão de Curso</p>
-
-          <div class="project-buttons">
-            <a href="#">Ver Projeto</a>
-            <a href="https://github.com/etflexa/wisdowkeeper">GitHub</a>
-          </div>
-
-        </div>
-
-        <div class="project-card">
-
-          <img loading="lazy" src="img/proj2.png" alt="Sistema de Notificação de Licitações">
-
-          <h3>Notificação de Licitações</h3>
-
-          <p class="project_description">Aplicação que tem como objetivo, notificar empresas sobre novas licitações lançadas.</p>
-
-          <div class="project-buttons">
-            <a href="#">Ver Projeto</a>
-            <a href="https://github.com/etflexa/app-notificacao-licitacao">GitHub</a>
-          </div>
-
-        </div>
-
-        <div class="project-card">
-
-          <img loading="lazy" src="img/proj3.png" alt="Landing Page para academia, com controle de contatos">
-
-          <h3>Landing Page</h3>
-
-          <p>Landing Page para academia, com controle de contatos.</p>
-
-          <div class="project-buttons">
-            <a href="#">Ver Projeto</a>
-            <a href="https://github.com/etflexa/landing_page_academia_html_css_javascript_php_mysql">GitHub</a>
-          </div>
-
-        </div>
-
-         <div class="project-card">
-
-          <img loading="lazy" src="img/proj4.png" alt="Página para captura de interessados">
-
-          <h3>Landing Page</h3>
-
-          <p class="project_description">O MacaPrice é uma landing page desenvolvida com o objetivo de captar e validar o interesse de usuários em uma futura plataforma de cotação entre compradores e fornecedores.</p>
-
-          <div class="project-buttons">
-            <a href="https://macapriceap.onrender.com/" target="_blank">Ver Projeto</a>
-            <a href="https://github.com/etflexa/landing_page_academia_html_css_javascript_php_mysql">GitHub</a>
-          </div>
-
-        </div>
-
-      </div>
-
-    </div>
-
-  </section>
-
- <section class="contato" id="contato">
-
-  <div class="container">
-
-    <h2 class="section-title">Contato</h2>
-
-    <div class="contact-wrapper">
-
-
-      <div class="contact-info">
-
-        <div class="social-links">
-
-          <a href="https://www.youtube.com/@teixeiraeduardo2310" target="_blank" rel="noopener noreferrer" class="social-item">
-            YouTube
-          </a>
-
-          <a href="https://www.linkedin.com/in/-eduardo-teixeira-/" target="_blank" rel="noopener noreferrer" class="social-item">
-            LinkedIn
-          </a>
-
-          <a href="https://github.com/etflexa" target="_blank" rel="noopener noreferrer" class="social-item">
-            GitHub
-          </a>
-
-        </div>
-
-      </div>
-
-      
-
-     <form class="contact-form" action="https://formspree.io/f/xojkpzdk" method="POST">
-
-      <input type="text" name="name" placeholder="Seu nome" required>
-
-      <input type="email" name="email" placeholder="Seu email" required>
-
-      <textarea name="message" placeholder="Sua mensagem" required></textarea>
-
-      <button type="submit">Enviar mensagem</button>
-
-      </form>
-
-    </div>
-
-  </div>
-
-</section>
-
-
-  
-
-  <footer>
-
-    <p>© 2026 Eduardo - Todos os direitos reservados</p>
-
   </footer>
 
+  <button class="to-top" type="button" aria-label="Voltar ao topo">
+    <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow-up"></use></svg>
+  </button>
+
+  <script src="js/i18n.js" defer></script>
+  <script src="js/main.js" defer></script>
 </body>
+
 </html>
-
-<script type="application/ld+json">
-
-{
-"@context":"https://schema.org",
-"@type":"Person",
-"name":"Eduardo Teixeira",
-"url":"https://teixeiradev.com.br",
-"jobTitle":"Desenvolvedor Full Stack",
-"image":"https://teixeiradev.com.br/img/perfil.jpeg",
-"sameAs":[
-"https://github.com/etflexa",
-"https://www.linkedin.com/in/-eduardo-teixeira-/",
-"https://www.youtube.com/@teixeiraeduardo2310"
-]
-}
-
-</script>
